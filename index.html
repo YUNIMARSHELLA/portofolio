@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <h1><b>Portofolio  <i></i></h1><br>
+
+  <!-- SVG Definitions for Gradient -->
+  <svg style="display: none;">
+    <defs>
+      <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#ff88b0;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#dd6fa5;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Hero/Header yang dinamis -->
+  <div class="hero-section" id="heroSection">
+    <div class="hero-icon" id="heroIcon">🌅</div>
+    <h2 class="hero-title" id="heroTitle">Beranda</h2>
+    <p class="hero-subtitle" id="heroSubtitle">Selamat datang di portofolio saya</p>
+  </div>
+
+  <nav class="dashboard-nav" aria-label="Dashboard navigation">
+    <ul>
+      <li class="nav-item active"><a href="#">Beranda</a></li>
+      <li class="nav-item"><a href="#biodata">Profil</a></li>
+      <li class="nav-item"><a href="#tentang-saya">Tentang Saya</a></li>
+      <li class="nav-item"><a href="#pendidikan">Pendidikan</a></li>
+      <li class="nav-item"><a href="#hobi">Hobi</a></li>
+      <li class="nav-item"><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <div class="section-title-box">
+    <span class="section-icon">👤</span>
+    <h2>biodata</h2>
+  </div>
+  <section id="biodata" class="biodata">
+    <img id="profile-photo" class="profile-photo" src="profile.jpeg" alt="foto" width="200px" height="200px" style="border-radius: 50%;">
+    <div class="profile-name">YUNI MARSHELLA</div>
+  </section>
+
+  <div class="section-title-box">
+    <span class="section-icon">👤</span>
+    <h2>tentang saya</h2>
+  </div>
+  <section id="tentang-saya" class="about">
+    <p><i>nama saya yuni marshella bisa di panggil sella. saya anak bungsu daari 2 bersaudara saya suka hidup sehat dan berolahraga, status saya sekarang mahasiswa semester2, saya jurusan teknologi rekayasa prangkat lunak D4, saya suka yang berbau-bau mathca dan saya suka ber outfit yang sesuai fesyen saya, sebelumnya saya tidak punya pengalaman di bidan TI, tapi modal nekat, saya ingin menjadi seperti orag lain yang yang sukses dengan usahanya sendiri. itu saja tentang saya.</i></p>
+  </section>
+
+  <div class="section-title-box">
+    <span class="section-icon">🎓</span>
+    <h2>pendidikan</h2>
+  </div>
+  <section id="pendidikan" class="education">
+    <ul>
+      <li>SD 07 TANJUNG JABUNG TIMUR</li>
+      <li>SMP 17 TANJUNG JABUNG TIMUR</li>
+      <li>MA TANJUNG JABUNG TIMUR</li>
+    </ul>
+  </section>
+
+  <div class="section-title-box">
+    <span class="section-icon">📞</span>
+    <h2>kontak</h2>
+  </div>
+  <section id="kontak" class="contact">
+    <ul>
+      <li class="email-item" data-email="yunimarshella@gmail.com"><a href="#">📧 yunimarshella@gmail.com</a></li>
+      <li class="phone-item" data-phone="085709299586"><a href="#">📱 085709299586</a></li>
+      <li class="insta-item" data-instagram="@sc.sllao6"><a href="#">📷 @sc.sllao6</a></li>
+    </ul>
+  </section>
+
+  <div class="section-title-box">
+    <span class="section-icon">❤️</span>
+    <h2>hobi</h2>
+  </div>
+  <section id="hobi" class="hobi">
+    <div class="hobi-grid">
+      <div class="hobi-card">
+        <svg class="circular-progress" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" class="progress-circle-bg"></circle>
+          <circle cx="50" cy="50" r="45" class="progress-circle" style="--percentage: 80;"></circle>
+        </svg>
+        <div class="hobi-label">gym</div>
+      </div>
+      <div class="hobi-card">
+        <svg class="circular-progress" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" class="progress-circle-bg"></circle>
+          <circle cx="50" cy="50" r="45" class="progress-circle" style="--percentage: 60;"></circle>
+        </svg>
+        <div class="hobi-label">Tidur</div>
+      </div>
+      <div class="hobi-card">
+        <svg class="circular-progress" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" class="progress-circle-bg"></circle>
+          <circle cx="50" cy="50" r="45" class="progress-circle" style="--percentage: 85;"></circle>
+        </svg>
+        <div class="hobi-label">Healing</div>
+      </div>
+      <div class="hobi-card">
+        <svg class="circular-progress" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" class="progress-circle-bg"></circle>
+          <circle cx="50" cy="50" r="45" class="progress-circle" style="--percentage: 86;"></circle>
+        </svg>
+        <div class="hobi-label">Memasak</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal untuk menampilkan informasi kontak -->
+  <div id="contactModal" class="contact-modal">
+    <div class="contact-modal-content">
+      <span class="contact-modal-close">&times;</span>
+      <div class="contact-modal-header">
+        <span id="contactIcon" class="contact-modal-icon"></span>
+        <h3 id="contactTitle"></h3>
+      </div>
+      <div class="contact-modal-body">
+        <p id="contactValue"></p>
+        <button id="copyBtn" class="copy-btn">📋 Copy</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="style/projek.js"></script>
+</body>
+</html>

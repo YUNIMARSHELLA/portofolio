@@ -1,0 +1,40 @@
+header{
+
+#background-color: #e68aa8;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(168, 55, 55, 0.2);
+}
+
+#profile-photo {
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+}
+
+#tentang-saya {
+  background-color: #e68aa8;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(168, 55, 55, 0.2);
+
+}
+
+#pendidikan {
+  background-color: #34b454;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(60,100,40,0.2);
+}
+
+#kontak {
+  background-color: #cfe6ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(60,100,160,0.2);
+}
+
+
